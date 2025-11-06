@@ -1,0 +1,222 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+section{
+  width: 100%;
+  height: 10vh;
+}
+
+section nav{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  position: fixed;
+  right: 0;
+  left: 0;
+  background: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+}
+
+section nav .logo img{
+  width: 100px;
+  cursor: pointer;
+  margin: 7px 0;
+}
+
+section nav ul{
+  list-style: none;
+}
+
+section nav ul li{
+  display: inline-block;
+  margin: 0 15px;
+}
+
+section nav ul li a{
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  font-size: 17px;
+  transition: 0.1s;
+}
+
+section nav ul .sub-menu{
+  position: absolute;
+  display: none;
+}
+
+section nav ul li:hover .sub-menu{
+  display: block;
+}
+
+section nav ul li .sub-menu{
+  list-style: none;
+  text-align: left;
+  left: 660px;
+  width: 200px;
+  line-height: 150%;
+}
+
+section nav ul .sub-menu li{
+  background-color: rgba(255, 253, 253, 0.629);
+}
+
+section nav ul .sub-menu li a{
+  display: block;
+  padding: 5px;
+  text-decoration: none;
+}
+
+section nav ul li a::after{
+  content: '';
+  width: 0;
+  height: 2px;
+  background: #fac031;
+  display: block;
+  transition: 0.2s linear;
+}
+
+section nav ul li a:hover::after{
+  width: 100%;
+}
+
+section nav ul li a:hover{
+  color: #fac031;
+}
+
+section nav .icon i{
+  font-size: 18px;
+  color: black;
+  margin: 0 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+section nav .icon i:hover{
+  color: #fac031;
+}
+
+section nav .account{
+  position: absolute;
+  display: none;
+}
+
+section nav i .account{
+  list-style: none;
+  text-align: left;
+  top: 20px;
+  right: 7px;
+  width: 140px;
+  line-height: 150%;
+}
+
+section nav i:hover .account{
+  display: block;
+}
+
+section nav .account li{
+  background-color: rgba(255, 253, 253, 0.629);
+}
+
+section nav .account li a{
+  display: block;
+  padding: 5px;
+  text-decoration: none;
+}
+
+.cart-container {
+  width: 60%;
+  margin: 20px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  color: #333;
+}
+
+.cart-item {
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+}
+
+.shop-name {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.item img {
+  width: 80px;
+  height: 80px;
+  border-radius: 5px;
+}
+
+.item-info {
+  flex-grow: 1;
+}
+
+.price {
+  color: #d0021b;
+  font-weight: bold;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: gray;
+  font-size: 14px;
+}
+
+.quantity {
+  display: flex;
+  align-items: center;
+}
+
+.quantity button {
+  width: 25px;
+  height: 25px;
+  border: none;
+  background: #ddd;
+  cursor: pointer;
+}
+
+.quantity input {
+  width: 40px;
+  text-align: center;
+  border: 1px solid #ccc;
+}
+
+.checkout {
+  text-align: right;
+  margin-top: 20px;
+}
+
+.buy-btn {
+  background: #d0021b;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.buy-btn:hover {
+  background: #a00116;
+}
